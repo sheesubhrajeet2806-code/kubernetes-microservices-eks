@@ -1,0 +1,33 @@
+frontend:
+  replicaCount: 2
+  image:
+    repository: 022230547389.dkr.ecr.ap-south-1.amazonaws.com/devops-frontend
+    tag: v1
+  service:
+    port: 80
+  resources:
+    requests:
+      cpu: 100m
+      memory: 64Mi
+    limits:
+      cpu: 250m
+      memory: 128Mi
+
+backend:
+  replicaCount: 2
+  image:
+    repository: 022230547389.dkr.ecr.ap-south-1.amazonaws.com/devops-backend
+    tag: v1
+  service:
+    port: 5000
+  resources:
+    requests:
+      cpu: 100m
+      memory: 128Mi
+    limits:
+      cpu: 500m
+      memory: 256Mi
+
+ingress:
+  className: nginx
+  host: "aed2df2d3a5f94ab99631fe0b9b7a085-1734899738.ap-south-1.elb.amazonaws.com"

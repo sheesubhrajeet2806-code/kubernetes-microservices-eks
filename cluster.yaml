@@ -1,0 +1,31 @@
+
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: devops-eks-cluster
+  region: ap-south-1
+
+availabilityZones:
+  - ap-south-1a
+  - ap-south-1b
+
+vpc:
+  cidr: 10.0.0.0/16
+  nat:
+    gateway: Disable
+  clusterEndpoints:
+    publicAccess: true
+    privateAccess: true
+
+managedNodeGroups:
+  - name: devops-worker-nodes
+    instanceType: t3.medium
+    desiredCapacity: 2
+    minSize: 1
+    maxSize: 3
+    volumeSize: 20
+    privateNetworking: false
+    ssh:
+      allow: false
+
