@@ -186,19 +186,6 @@ kubernetes-microservices-eks/
 | Frontend replicas were not updating during Helm upgrade | Restored the missing Deployment template and validated the chart |
 | Metrics API unavailable | Investigated APIService endpoints and corrected the Metrics Server Service selector |
 
-## 📸 Implementation Screenshots
-
-Practical implementation screenshots are organized in the `screenshots/` directory, covering:
-
-- AWS EKS cluster and worker nodes
-- Amazon ECR container images
-- Kubernetes Deployments and Services
-- NGINX Ingress and AWS Load Balancer
-- Helm release history
-- Liveness and readiness probes
-- Metrics Server resource utilization
-- HPA scale-up and scale-down testing
-- Final working application and backend API response
 
 ## ✅ Project Outcomes
 
